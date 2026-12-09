@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "BlockerKit",
-            url: "https://github.com/hachiwareapps/BlockerKitSDK/releases/download/0.55.0/BlockerKit.xcframework.zip",
-            checksum: "880a76f3a20087c7cad997e491d9eaf29ff8cb86f4f7b0ab16292cbce0cea042"
+            url: "https://github.com/hachiwareapps/BlockerKitSDK/releases/download/0.56.0/BlockerKit.xcframework.zip",
+            checksum: "0333867dcef2ab5fbbda20e53b285fc5454ce3d280ddec31096786741dbf519c"
         )
     ]
 )
